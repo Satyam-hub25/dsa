@@ -62,6 +62,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Satyam-hub25/dsa/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/Satyam-hub25/dsa/tree/master/0682-baseball-game) |
 | [0946-validate-stack-sequences](https://github.com/Satyam-hub25/dsa/tree/master/0946-validate-stack-sequences) |
 | [2974-minimum-number-game](https://github.com/Satyam-hub25/dsa/tree/master/2974-minimum-number-game) |
@@ -74,6 +75,7 @@
 | [0071-simplify-path](https://github.com/Satyam-hub25/dsa/tree/master/0071-simplify-path) |
 | [0151-reverse-words-in-a-string](https://github.com/Satyam-hub25/dsa/tree/master/0151-reverse-words-in-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Satyam-hub25/dsa/tree/master/0387-first-unique-character-in-a-string) |
+| [0412-fizz-buzz](https://github.com/Satyam-hub25/dsa/tree/master/0412-fizz-buzz) |
 | [0647-palindromic-substrings](https://github.com/Satyam-hub25/dsa/tree/master/0647-palindromic-substrings) |
 | [0692-top-k-frequent-words](https://github.com/Satyam-hub25/dsa/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Satyam-hub25/dsa/tree/master/0767-reorganize-string) |
@@ -252,6 +254,7 @@
 |  |
 | ------- |
 | [0263-ugly-number](https://github.com/Satyam-hub25/dsa/tree/master/0263-ugly-number) |
+| [0412-fizz-buzz](https://github.com/Satyam-hub25/dsa/tree/master/0412-fizz-buzz) |
 | [1037-valid-boomerang](https://github.com/Satyam-hub25/dsa/tree/master/1037-valid-boomerang) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Satyam-hub25/dsa/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Satyam-hub25/dsa/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
