@@ -84,6 +84,7 @@
 | [0692-top-k-frequent-words](https://github.com/Satyam-hub25/dsa/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Satyam-hub25/dsa/tree/master/0767-reorganize-string) |
 | [1189-maximum-number-of-balloons](https://github.com/Satyam-hub25/dsa/tree/master/1189-maximum-number-of-balloons) |
+| [1844-replace-all-digits-with-characters](https://github.com/Satyam-hub25/dsa/tree/master/1844-replace-all-digits-with-characters) |
 | [3174-clear-digits](https://github.com/Satyam-hub25/dsa/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Satyam-hub25/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
