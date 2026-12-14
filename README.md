@@ -11,6 +11,7 @@
 | [0055-jump-game](https://github.com/Satyam-hub25/dsa/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Satyam-hub25/dsa/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/Satyam-hub25/dsa/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/Satyam-hub25/dsa/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Satyam-hub25/dsa/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Satyam-hub25/dsa/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Satyam-hub25/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -134,6 +135,7 @@
 | ------- |
 | [0015-3sum](https://github.com/Satyam-hub25/dsa/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/Satyam-hub25/dsa/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Satyam-hub25/dsa/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Satyam-hub25/dsa/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Satyam-hub25/dsa/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Satyam-hub25/dsa/tree/master/0215-kth-largest-element-in-an-array) |
@@ -163,6 +165,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Satyam-hub25/dsa/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Satyam-hub25/dsa/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Satyam-hub25/dsa/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/Satyam-hub25/dsa/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Satyam-hub25/dsa/tree/master/0088-merge-sorted-array) |
 | [0143-reorder-list](https://github.com/Satyam-hub25/dsa/tree/master/0143-reorder-list) |
 | [0151-reverse-words-in-a-string](https://github.com/Satyam-hub25/dsa/tree/master/0151-reverse-words-in-a-string) |
@@ -171,6 +174,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Satyam-hub25/dsa/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Satyam-hub25/dsa/tree/master/0075-sort-colors) |
 ## Union-Find
 |  |
 | ------- |
@@ -305,4 +309,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Satyam-hub25/dsa/tree/master/0169-majority-element) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Satyam-hub25/dsa/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
