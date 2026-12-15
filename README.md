@@ -20,6 +20,7 @@
 | [0134-gas-station](https://github.com/Satyam-hub25/dsa/tree/master/0134-gas-station) |
 | [0162-find-peak-element](https://github.com/Satyam-hub25/dsa/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/Satyam-hub25/dsa/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/Satyam-hub25/dsa/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Satyam-hub25/dsa/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Satyam-hub25/dsa/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Satyam-hub25/dsa/tree/master/0238-product-of-array-except-self) |
@@ -80,6 +81,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Satyam-hub25/dsa/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0071-simplify-path](https://github.com/Satyam-hub25/dsa/tree/master/0071-simplify-path) |
 | [0151-reverse-words-in-a-string](https://github.com/Satyam-hub25/dsa/tree/master/0151-reverse-words-in-a-string) |
+| [0179-largest-number](https://github.com/Satyam-hub25/dsa/tree/master/0179-largest-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/Satyam-hub25/dsa/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/Satyam-hub25/dsa/tree/master/0412-fizz-buzz) |
 | [0647-palindromic-substrings](https://github.com/Satyam-hub25/dsa/tree/master/0647-palindromic-substrings) |
@@ -102,6 +104,7 @@
 | [0055-jump-game](https://github.com/Satyam-hub25/dsa/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Satyam-hub25/dsa/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Satyam-hub25/dsa/tree/master/0134-gas-station) |
+| [0179-largest-number](https://github.com/Satyam-hub25/dsa/tree/master/0179-largest-number) |
 | [0767-reorganize-string](https://github.com/Satyam-hub25/dsa/tree/master/0767-reorganize-string) |
 | [1710-maximum-units-on-a-truck](https://github.com/Satyam-hub25/dsa/tree/master/1710-maximum-units-on-a-truck) |
 | [1833-maximum-ice-cream-bars](https://github.com/Satyam-hub25/dsa/tree/master/1833-maximum-ice-cream-bars) |
@@ -138,6 +141,7 @@
 | [0075-sort-colors](https://github.com/Satyam-hub25/dsa/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Satyam-hub25/dsa/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Satyam-hub25/dsa/tree/master/0169-majority-element) |
+| [0179-largest-number](https://github.com/Satyam-hub25/dsa/tree/master/0179-largest-number) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Satyam-hub25/dsa/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Satyam-hub25/dsa/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/Satyam-hub25/dsa/tree/master/0347-top-k-frequent-elements) |
