@@ -10,9 +10,11 @@ class Solution {
        // (b+a).compareto(a+b) means if 102(a+b) <210(b+a) so always return max firs as sorted formate;;
        Arrays.sort(ans,(a,b)->
        (b+a).compareTo(a+b));
+       //aapendinig all in stringbuider
        for(int i=0; i<ans.length; i++){
         aans.append(ans[i]);
        }
+       //stringbuilder sorting alwys gives largest combining elemnt first;
        if(aans.charAt(0)=='0') return "0";
        return aans.toString();
     }
