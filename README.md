@@ -45,6 +45,7 @@
 | [2974-minimum-number-game](https://github.com/Satyam-hub25/dsa/tree/master/2974-minimum-number-game) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Satyam-hub25/dsa/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Satyam-hub25/dsa/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Satyam-hub25/dsa/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Binary Search
 |  |
 | ------- |
@@ -98,6 +99,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Satyam-hub25/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Satyam-hub25/dsa/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0647-palindromic-substrings](https://github.com/Satyam-hub25/dsa/tree/master/0647-palindromic-substrings) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Satyam-hub25/dsa/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
 | ------- |
