@@ -39,6 +39,7 @@
 | [1046-last-stone-weight](https://github.com/Satyam-hub25/dsa/tree/master/1046-last-stone-weight) |
 | [1710-maximum-units-on-a-truck](https://github.com/Satyam-hub25/dsa/tree/master/1710-maximum-units-on-a-truck) |
 | [1833-maximum-ice-cream-bars](https://github.com/Satyam-hub25/dsa/tree/master/1833-maximum-ice-cream-bars) |
+| [2104-sum-of-subarray-ranges](https://github.com/Satyam-hub25/dsa/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/Satyam-hub25/dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Satyam-hub25/dsa/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2865-beautiful-towers-i](https://github.com/Satyam-hub25/dsa/tree/master/2865-beautiful-towers-i) |
@@ -64,6 +65,7 @@
 | [0682-baseball-game](https://github.com/Satyam-hub25/dsa/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Satyam-hub25/dsa/tree/master/0739-daily-temperatures) |
 | [0946-validate-stack-sequences](https://github.com/Satyam-hub25/dsa/tree/master/0946-validate-stack-sequences) |
+| [2104-sum-of-subarray-ranges](https://github.com/Satyam-hub25/dsa/tree/master/2104-sum-of-subarray-ranges) |
 | [2865-beautiful-towers-i](https://github.com/Satyam-hub25/dsa/tree/master/2865-beautiful-towers-i) |
 | [3174-clear-digits](https://github.com/Satyam-hub25/dsa/tree/master/3174-clear-digits) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Satyam-hub25/dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -163,6 +165,7 @@
 | [0496-next-greater-element-i](https://github.com/Satyam-hub25/dsa/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Satyam-hub25/dsa/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Satyam-hub25/dsa/tree/master/0739-daily-temperatures) |
+| [2104-sum-of-subarray-ranges](https://github.com/Satyam-hub25/dsa/tree/master/2104-sum-of-subarray-ranges) |
 | [2865-beautiful-towers-i](https://github.com/Satyam-hub25/dsa/tree/master/2865-beautiful-towers-i) |
 ## Enumeration
 |  |
