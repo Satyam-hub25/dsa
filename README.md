@@ -38,6 +38,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/Satyam-hub25/dsa/tree/master/0977-squares-of-a-sorted-array) |
 | [1037-valid-boomerang](https://github.com/Satyam-hub25/dsa/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/Satyam-hub25/dsa/tree/master/1046-last-stone-weight) |
+| [1122-relative-sort-array](https://github.com/Satyam-hub25/dsa/tree/master/1122-relative-sort-array) |
 | [1710-maximum-units-on-a-truck](https://github.com/Satyam-hub25/dsa/tree/master/1710-maximum-units-on-a-truck) |
 | [1833-maximum-ice-cream-bars](https://github.com/Satyam-hub25/dsa/tree/master/1833-maximum-ice-cream-bars) |
 | [2104-sum-of-subarray-ranges](https://github.com/Satyam-hub25/dsa/tree/master/2104-sum-of-subarray-ranges) |
@@ -131,6 +132,7 @@
 | [0496-next-greater-element-i](https://github.com/Satyam-hub25/dsa/tree/master/0496-next-greater-element-i) |
 | [0692-top-k-frequent-words](https://github.com/Satyam-hub25/dsa/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Satyam-hub25/dsa/tree/master/0767-reorganize-string) |
+| [1122-relative-sort-array](https://github.com/Satyam-hub25/dsa/tree/master/1122-relative-sort-array) |
 | [1189-maximum-number-of-balloons](https://github.com/Satyam-hub25/dsa/tree/master/1189-maximum-number-of-balloons) |
 | [2295-replace-elements-in-an-array](https://github.com/Satyam-hub25/dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Satyam-hub25/dsa/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -158,6 +160,7 @@
 | [0692-top-k-frequent-words](https://github.com/Satyam-hub25/dsa/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Satyam-hub25/dsa/tree/master/0767-reorganize-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/Satyam-hub25/dsa/tree/master/0977-squares-of-a-sorted-array) |
+| [1122-relative-sort-array](https://github.com/Satyam-hub25/dsa/tree/master/1122-relative-sort-array) |
 | [1710-maximum-units-on-a-truck](https://github.com/Satyam-hub25/dsa/tree/master/1710-maximum-units-on-a-truck) |
 | [1833-maximum-ice-cream-bars](https://github.com/Satyam-hub25/dsa/tree/master/1833-maximum-ice-cream-bars) |
 | [2974-minimum-number-game](https://github.com/Satyam-hub25/dsa/tree/master/2974-minimum-number-game) |
@@ -192,6 +195,7 @@
 | ------- |
 | [0056-merge-intervals](https://github.com/Satyam-hub25/dsa/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Satyam-hub25/dsa/tree/master/0075-sort-colors) |
+| [1122-relative-sort-array](https://github.com/Satyam-hub25/dsa/tree/master/1122-relative-sort-array) |
 ## Union-Find
 |  |
 | ------- |
@@ -323,6 +327,7 @@
 ## Counting Sort
 |  |
 | ------- |
+| [1122-relative-sort-array](https://github.com/Satyam-hub25/dsa/tree/master/1122-relative-sort-array) |
 | [1833-maximum-ice-cream-bars](https://github.com/Satyam-hub25/dsa/tree/master/1833-maximum-ice-cream-bars) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -332,4 +337,5 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Satyam-hub25/dsa/tree/master/0075-sort-colors) |
+| [1122-relative-sort-array](https://github.com/Satyam-hub25/dsa/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
