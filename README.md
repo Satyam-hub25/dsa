@@ -220,6 +220,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0092-reverse-linked-list-ii](https://github.com/Satyam-hub25/dsa/tree/master/0092-reverse-linked-list-ii) |
 | [0143-reorder-list](https://github.com/Satyam-hub25/dsa/tree/master/0143-reorder-list) |
 | [0328-odd-even-linked-list](https://github.com/Satyam-hub25/dsa/tree/master/0328-odd-even-linked-list) |
 | [0622-design-circular-queue](https://github.com/Satyam-hub25/dsa/tree/master/0622-design-circular-queue) |
