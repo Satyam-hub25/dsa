@@ -343,4 +343,8 @@
 | ------- |
 | [0075-sort-colors](https://github.com/Satyam-hub25/dsa/tree/master/0075-sort-colors) |
 | [1122-relative-sort-array](https://github.com/Satyam-hub25/dsa/tree/master/1122-relative-sort-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Satyam-hub25/dsa/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
